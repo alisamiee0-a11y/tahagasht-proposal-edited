@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پروپوزال سئو طاهاگشت - ۱۴۰۵</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .taha-blue { background-color: #333079; }
+        .taha-yellow { background-color: #F1C400; }
+        .text-taha-blue { color: #333079; }
+        .text-taha-yellow { color: #F1C400; }
+
+        .presentation-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .slide {
+            display: none;
+            width: 90%;
+            max-width: 1100px;
+            height: 80%;
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            padding: 3rem;
+            flex-direction: column;
+            justify-content: center;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .slide.active { display: flex; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .nav-btn {
+            position: absolute;
+            bottom: 30px;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: bold;
+            z-index: 100;
+        }
+
+        #prevBtn { left: 50px; border: 2px solid #333079; color: #333079; }
+        #nextBtn { right: 50px; background: #333079; color: white; }
+        #nextBtn:hover { background: #F1C400; color: #333079; }
+
+        .service-card {
+            border-right: 4px solid #F1C400;
+            background: #f9f9f9;
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            transition: 0.3s;
+        }
+        
+        .service-card:hover { background: #fffdf0; transform: scale(1.02); }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        th { background: #333079; color: white; padding: 12px; text-align: center; }
+        td { border: 1px solid #eee; padding: 10px; text-align: center; }
+        tr:nth-child(even) { background: #f8f8f8; }
+
+        .badge {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            background: #eee;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="presentation-container">
+    <!-- Slide 1: Welcome -->
+    <div class="slide active items-center text-center">
+        <h1 class="text-4xl md:text-5xl font-bold text-taha-blue">پروپوزال استراتژیک سئو (دوره گذار)</h1>
+        <p class="text-xl text-gray-500 mt-6">آماده‌سازی زیرساخت‌های طاهاگشت برای بازگشت به اوج</p>
+        <div class="mt-10 p-4 border-t-2 border-taha-yellow italic text-gray-400">تدوین شده برای بازه زمانی ۶ ماهه (تا شهریور ۱۴۰۵)</div>
+    </div>
+
+    <!-- Slide 2: Context & Strategy -->
+    <div class="slide">
+        <h2 class="text-3xl font-bold text-taha-blue mb-6 border-b-4 border-taha-yellow pb-2 inline-block">استراتژی در شرایط کنونی</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-4">
+            <div class="bg-blue-50 p-6 rounded-xl">
+                <h3 class="font-bold text-xl mb-4 text-blue-900">واقعیت‌های بازار</h3>
+                <ul class="list-disc pr-5 space-y-3 text-gray-700">
+                    <li>توقف موقت خدمات گردشگری به دلیل شرایط منطقه.</li>
+                    <li>پیش‌بینی تداوم شرایط تا نیمه سال ۱۴۰۵.</li>
+                    <li>فرصت طلایی برای اصلاح فنی سایت بدون ترافیک حساس.</li>
+                </ul>
+            </div>
+            <div class="bg-yellow-50 p-6 rounded-xl border-r-4 border-taha-yellow">
+                <h3 class="font-bold text-xl mb-4 text-yellow-900">چرا سئو متوقف نشےد؟</h3>
+                <ul class="list-disc pr-5 space-y-3 text-gray-700">
+                    <li>حفظ رتبه‌های فعلی در برابر رقبا.</li>
+                    <li>تکمیل صفحات زیرساختی محصولات، یک سرمایه گذاری بلندمدت است و باید انجام شود.</li>
+                    <li>بهره‌وری حداکثری از تیم فنی فعال برای تسریع ریدیزاین.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: Services List -->
+    <div class="slide">
+        <h2 class="text-2xl font-bold text-taha-blue mb-4">لیست خدمات و عملیات محتوایی (ماهانه)</h2>
+        <div class="overflow-y-auto pr-2">
+            <table>
+                <thead>
+                    <tr>
+                        <th>بخش</th>
+                        <th>تعداد</th>
+                        <th>شرح فعالیت</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="font-bold">صفحات بلیط هواپیما</td>
+                        <td>۱۰ صفحه</td>
+                        <td>مقاصد، فرودگاه‌های مهم، شهرها و کشورها</td>
+                    </tr>
+                    <tr>
+                        <td class="font-bold">صفحات تور</td>
+                        <td>۱۰ صفحه</td>
+                        <td>اولویت دبی و استانبول + تکمیل سایر مقاصد</td>
+                    </tr>
+                    <tr>
+                        <td class="font-bold">صفحات هتل</td>
+                        <td>۱۰ صفحه</td>
+                        <td>۱۰ هتل برتر در دبی و استانبول</td>
+                    </tr>
+                    <tr>
+                        <td class="font-bold">بهینه‌سازی تورهای اصلی</td>
+                        <td>۸ صفحه</td>
+                        <td>اصلاح سال، توضیحات متا، عناوین و بدنه</td>
+                    </tr>
+                    <tr>
+                        <td class="font-bold">بهینه‌سازی بلیط</td>
+                        <td>۷ صفحه</td>
+                        <td>به‌روزرسانی محتوای قدیمی و بهبود نرخ کلیک</td>
+                    </tr>
+                    <tr class="taha-yellow font-bold">
+                        <td>جمع کل صفحات</td>
+                        <td>۴۵ مورد</td>
+                        <td>عملیات زیرساختی کامل محتوایی</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Slide 4: Technical & Product -->
+    <div class="slide">
+        <h2 class="text-3xl font-bold text-taha-blue mb-8">تعامل با تیم فنی و محصول</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="service-card">
+                <h4 class="font-bold text-taha-blue">۱. مشاوره ریدیزاین (Redesign)</h4>
+                <p class="text-sm text-gray-600 mt-2">همکاری نزدیک با تیم محصول و فنی در پروسه طراحی مجدد سایت برای تضمین رعایت استانداردهای SEO در ساختار جدید.</p>
+            </div>
+            <div class="service-card">
+                <h4 class="font-bold text-taha-blue">۲. توقف فعالیت‌های پرهزینه</h4>
+                <p class="text-sm text-gray-600 mt-2">پیشنهاد توقف رپورتاژ آگهی و لینک‌سازی خارجی برای مدیریت هزینه‌ها در شرایط فعلی و تمرکز بر سئوی داخلی (On-Page).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 5: Reporting & Communication -->
+    <div class="slide items-center">
+        <h2 class="text-3xl font-bold text-taha-blue mb-8">مدل همکاری و گزارش‌دهی</h2>
+        <div class="w-full max-w-2xl bg-gray-50 p-8 rounded-2xl border-2 border-dashed border-taha-blue">
+            <div class="flex items-start mb-6">
+                <div class="bg-taha-blue text-white rounded-full h-8 w-8 flex items-center justify-center ml-4 shrink-0">۱</div>
+                <div>
+                    <h4 class="font-bold">گزارش روزانه</h4>
+                    <p class="text-gray-600">ارسال چک‌لیست فعالیت‌های انجام شده در پایان هر روز مستقیم برای مدیریت.</p>
+                </div>
+            </div>
+            <div class="flex items-start mb-6">
+                <div class="bg-taha-blue text-white rounded-full h-8 w-8 flex items-center justify-center ml-4 shrink-0">۲</div>
+                <div>
+                    <h4 class="font-bold">برنامه‌ریزی هفتگی</h4>
+                    <p class="text-gray-600">ارسال لیست تسک‌های محقق شده هفته جاری و برنامه عملیاتی هفته آتی در روزهای پنجشنبه.</p>
+                </div>
+            </div>
+            <div class="flex items-start">
+                <div class="bg-taha-blue text-white rounded-full h-8 w-8 flex items-center justify-center ml-4 shrink-0">۳</div>
+                <div>
+                    <h4 class="font-bold">همکاری دورکاری کامل</h4>
+                    <p class="text-gray-600">با توجه به شرایط، تمرکز بر خروجی کار (Task-Oriented) به جای حضور فیزیکی در شرکت.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 6: Financial & Conclusion -->
+    <div class="slide items-center text-center">
+        <h2 class="text-3xl font-bold text-taha-blue mb-8">برآورد مالی و جمع‌بندی</h2>
+        <div class="bg-white border-4 border-taha-blue p-10 rounded-3xl shadow-2xl relative">
+            <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-taha-yellow text-taha-blue px-6 py-1 rounded-full font-bold">اصلاح شده</div>
+            <p class="text-2xl mb-4 text-gray-600">مبلغ قرارداد ماهانه:</p>
+            <div class="text-5xl font-bold text-taha-blue mb-4">۲۲,۵۰۰,۰۰۰ <span class="text-xl">تومان</span></div>
+            <p class="text-gray-500 max-w-md">این عدد با هدف حفظ تداوم همکاری در شرایط فعلی و متناسب با حجم جدید تسک‌ها در نظر گرفته شده است.</p>
+        </div>
+        <div class="mt-12 text-gray-400 text-lg">
+            در صورت بهبود شرایط و بازگشت بازار، پکیج‌های توسعه‌ای (آژانس‌های AI و رپورتاژ) قابل اضافه شدن است.
+        </div>
+        <p class="mt-8 font-bold text-taha-blue">با امید به روزهای روشن برای صنعت گردشگری ایران</p>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <button id="prevBtn" class="nav-btn">قبلی</button>
+    <button id="nextBtn" class="nav-btn">بعدی</button>
+</div>
+
+<script>
+    const slides = document.querySelectorAll('.slide');
+    const nextBtn = document.getElementById('nextBtn');
+    const prevBtn = document.getElementById('prevBtn');
+    let currentSlide = 0;
+
+    function showSlide(index) {
+        slides.forEach((slide, i) => {
+            slide.classList.toggle('active', i === index);
+        });
+        
+        prevBtn.style.visibility = index === 0 ? 'hidden' : 'visible';
+        nextBtn.innerText = index === slides.length - 1 ? 'پایان' : 'بعدی';
+    }
+
+    nextBtn.addEventListener('click', () => {
+        if (currentSlide < slides.length - 1) {
+            currentSlide++;
+            showSlide(currentSlide);
+        } else {
+            currentSlide = 0;
+            showSlide(currentSlide);
+        }
+    });
+
+    prevBtn.addEventListener('click', () => {
+        if (currentSlide > 0) {
+            currentSlide--;
+            showSlide(currentSlide);
+        }
+    });
+
+    showSlide(currentSlide);
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') prevBtn.click();
+        if (e.key === 'ArrowLeft') nextBtn.click();
+    });
+</script>
+
+</body>
+</html>
